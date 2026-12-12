@@ -4,29 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>503 - Service Unavailable</title>
-    <script>
-  (function () {
-    const chimeUrl = "https://winsmxp.pages.dev/Windows-8-startup.wav";
-    const audio = new Audio(chimeUrl);
-    audio.volume = 0.6;
-    audio.preload = "auto";
-    let played = false;
 
-    function triggerChime() {
-      if (played) return;
-      audio.play().then(() => {
-        played = true;
-      }).catch(() => {
-        // Autoplay blocked; will trigger on first user interaction below
-      });
-    }
-
-    window.addEventListener("DOMContentLoaded", triggerChime);
-
-    ["pointerdown", "keydown"].forEach((evt) => {
-      window.addEventListener(evt, triggerChime, { once: true });
-    });
-  })();
 </script>
   <style>
     :root {
